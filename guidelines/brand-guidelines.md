@@ -1,6 +1,6 @@
 # TIQWorld Brand Guidelines
 
-Version 1.0 · 2026-12-16 · Status: **draft for brand-owner approval** (see "Open items").
+Version 1.1 · 2026-12-16 · Status: **draft for brand-owner approval** (see "Open items").
 
 ## 1. Who we are
 
@@ -32,7 +32,11 @@ The symbol is a globe with an orbit ring, a node and a forward arrow: talent mov
 
 | Use | File |
 |-----|------|
-| Default, on light or white | `logos/svg/tiqworld-symbol-color.svg` |
+| Primary logo, on light or white | `logos/wordmark/tiqworld-lockup-horizontal-color.svg` |
+| Primary logo, on dark | `logos/wordmark/tiqworld-lockup-horizontal-on-dark.svg` |
+| One-colour lockup | `logos/wordmark/tiqworld-lockup-horizontal-white.svg` / `-black.svg` |
+| Wordmark only (very wide, narrow spaces) | `logos/wordmark/tiqworld-wordmark-*.svg` |
+| Symbol, on light or white | `logos/svg/tiqworld-symbol-color.svg` |
 | Dark backgrounds, or one-colour print | `logos/svg/tiqworld-symbol-white.svg` |
 | Single-colour on light (fax, stamp, emboss) | `logos/svg/tiqworld-symbol-black.svg` |
 | App icon, social avatar | `logos/app-icons/` |
@@ -40,9 +44,17 @@ The symbol is a globe with an orbit ring, a node and a forward arrow: talent mov
 
 Cut-outs in the SVG and PNG files are transparent, so the symbol works on any solid background that meets the contrast rules below.
 
+### Wordmark and lockup
+
+- Lettering: "TIQWorld" in Space Grotesk Bold, converted to outlines, tracking -1%. In colour versions "TIQ" is Ink (or white on dark) and "World" is Brand Orange.
+- The horizontal lockup puts the symbol left of the wordmark. Symbol height is 2.6 times the capital height; the gap is 0.55 times the capital height. Do not change these proportions.
+- Use the lockup by default. Use the symbol alone where space is square or tiny (avatar, favicon, app icon).
+- Minimum lockup width: **96 px** on screen, **25 mm** in print.
+- Never retype the name in another font to make a logo. Use the files.
+
 ### Clear space and size
 
-- Keep clear space equal to **25% of the symbol's width** on every side.
+- Keep clear space equal to **25% of the symbol's width** on every side. For the lockup, use the height of the capital "T".
 - Minimum size: **24 px** on screen, **8 mm** in print. Below that, use the favicon.
 
 ### Backgrounds
@@ -123,7 +135,14 @@ These sizes are a starting scale for new collateral. The product's own scale liv
 - One primary button per view. Fill: Copper 600. Text: Ink.
 - Never hard-code colours in code; use the tokens.
 
-## 6. Imagery
+## 6. Messaging, imagery, video and templates
+
+- Taglines, boilerplate, bios and the "never say" list: `messaging/messaging.md`
+- Imagery rules and licence log: `imagery/`
+- Video rules and approved cuts: `video/`
+- Email signature and social template: `templates/`
+
+## 7. Imagery (summary)
 
 - Real product screenshots only. No invented dashboards or mock data.
 - No AI-generated images that contain text.
@@ -132,8 +151,8 @@ These sizes are a starting scale for new collateral. The product's own scale liv
 ## Open items (need the brand owner)
 
 1. **Approve the logo set.** Variants here are derived from the existing master mark (recoloured and given transparent cut-outs). The master has no official wordmark file for TIQWorld alone.
-2. **Wordmark and horizontal lockup.** None exists. Commission or approve one before using lettering next to the symbol.
+2. **Wordmark and horizontal lockup.** Drafted in v1.1 from Space Grotesk Bold. A designer should review kerning and the symbol-to-text proportion before first print use.
 3. **Theme.** The product has both a light and a dark theme in code; an earlier enablement note says "dark only since v1.24.0". Confirm which is the default for marketing.
 4. **Orange in UI.** The logo orange (`#F38026`) differs from the UI copper (`#E06824`). Confirm this split is intentional.
-5. **Tagline.** "Human Intelligence + AI" appears on the site but is not confirmed as the official tagline.
+5. **Tagline.** The claims register lists "The Digital Layer for Manufacturing Quality" as usable (live About Us page). "Human Intelligence + AI" also appears on the site; confirm whether it is a second line or retired.
 6. **Legacy copper `#c97d4e`** appears in older marketing notes. Treated as superseded.

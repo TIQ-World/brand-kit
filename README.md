@@ -2,7 +2,7 @@
 
 Logos, colours, typography and rules for everything TIQWorld publishes. Open [`brand-sheet.html`](brand-sheet.html) for the visual summary, then read the [guidelines](guidelines/brand-guidelines.md).
 
-> Status: **v1.0 draft.** Values are extracted from the live product and the existing logo master. Open items for the brand owner are listed at the end of the guidelines.
+> Status: **v1.1 draft.** Values are extracted from the live product and the existing logo master. Open items for the brand owner are listed at the end of the guidelines.
 
 ## Contents
 
@@ -10,13 +10,18 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [`b
 |------|------|
 | `guidelines/brand-guidelines.md` | Name, voice, logo, colour, type, accessibility rules |
 | `brand-sheet.html` | One-page visual reference |
+| `logos/wordmark/` | Wordmark and horizontal lockup (outlined SVG): colour, on-dark, white, black |
 | `logos/svg/` | Symbol: colour, white, black (transparent cut-outs) |
 | `logos/png/` | The same at 128, 256, 512 and 1024 px |
 | `logos/app-icons/` | App icons (light, dark, orange) and favicon |
 | `logos/product/` | CareerLink lockup. A product mark, not the TIQWorld logo |
 | `logos/source/` | Untouched master files the variants are built from |
+| `messaging/` | Tagline, boilerplate, bios, "never say" list (verified claims only) |
+| `imagery/`, `video/` | Rules, licence log, approved-cut list |
+| `templates/` | Email signature, social post template |
 | `tokens/` | `tokens.json`, `tokens.css`, `tailwind.preset.cjs` |
-| `scripts/build_assets.py` | Rebuilds logo variants from `logos/source/` |
+| `scripts/build_assets.py` | Rebuilds symbol variants from `logos/source/` |
+| `scripts/build_wordmark.py` | Rebuilds wordmark and lockups (needs fontTools and `fonts/SpaceGrotesk-Bold.ttf`, not committed) |
 
 ## Quick start
 
@@ -38,6 +43,10 @@ python3 -I scripts/build_assets.py
 ```
 
 Do not hand-edit files in `logos/svg`, `logos/png` or `logos/app-icons`; change the script or the source and rebuild.
+
+## How this kit is maintained
+
+This repository is the single source of truth. Change a file by pull request, and update `guidelines/brand-guidelines.md` if a rule changes. Use release tags (`v1.1`, `v1.2`) so teams and agencies can cite a version. No photo or video library exists yet; add approved items with a licence entry.
 
 ## Not included on purpose
 

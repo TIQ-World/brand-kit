@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080">
+  <title>TIQWorld social post template, 1080x1080</title>
+  <!-- Replace the headline and sub text. Keep the 96 px margin. Font: Space Grotesk. -->
+  <rect width="1080" height="1080" fill="#101319"/>
+  <rect x="96" y="96" width="120" height="8" fill="#F38026"/>
+  <text x="96" y="400" font-family="Space Grotesk, system-ui, sans-serif" font-weight="700" font-size="96" fill="#E9EAEC">
+    <tspan x="96" dy="0">Headline goes</tspan><tspan x="96" dy="112">here in two or</tspan><tspan x="96" dy="112">three lines.</tspan>
+  </text>
+  <text x="96" y="800" font-family="Space Grotesk, system-ui, sans-serif" font-weight="400" font-size="36" fill="#949CA8">Supporting line. Verified facts only.</text>
+  <text x="96" y="984" font-family="Space Grotesk, system-ui, sans-serif" font-weight="600" font-size="32" fill="#F38026">tiqworld.com</text>
+  <!-- Logo: paste the contents of logos/wordmark/tiqworld-lockup-horizontal-on-dark.svg here, or place as <image>. -->
+  <image href="https://raw.githubusercontent.com/TIQ-World/brand-kit/main/logos/wordmark/tiqworld-lockup-horizontal-on-dark.svg" x="624" y="900" width="360" height="107"/>
+</svg>
