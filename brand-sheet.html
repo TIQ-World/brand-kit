@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TIQWorld Brand Kit</title>
+<link rel="stylesheet" href="tokens/tokens.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--tiq-canvas);color:var(--tiq-text);font:16px/24px var(--tiq-font-sans)}
+main{max-width:1040px;margin:0 auto;padding:48px 16px 96px}h1{font-size:40px;line-height:44px;margin:0 0 8px}
+h2{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--tiq-text-secondary);margin:56px 0 16px}
+p{margin:0 0 12px;color:var(--tiq-text-secondary)}.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.card{background:var(--tiq-surface);border:1px solid var(--tiq-border);border-radius:12px;overflow:hidden}
+.logo{height:150px;display:grid;place-items:center}.logo img{height:96px}.cap{padding:10px 14px;font-size:13px;line-height:18px;color:var(--tiq-text-secondary)}
+.sw{height:84px;padding:10px 12px;display:flex;align-items:flex-end;font:500 13px var(--tiq-font-mono)}.cap b{display:block;color:var(--tiq-text);font-weight:600}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;background:var(--tiq-copper-600);color:var(--tiq-on-primary);font-weight:600}
+.btn.alt{background:transparent;border:1px solid var(--tiq-border);color:var(--tiq-text)}.mono{font-family:var(--tiq-font-mono)}
+.bad{color:#DD1313}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+</style></head><body><main>
+<img src="logos/svg/tiqworld-symbol-color.svg" alt="TIQWorld symbol" height="72">
+<h1>TIQWorld Brand Kit</h1><p>v1.0 · draft for brand-owner approval · full rules in <span class="mono">guidelines/brand-guidelines.md</span></p>
+
+<h2>Logo</h2><div class="grid">
+<div class="card"><div class="logo"><img src="logos/svg/tiqworld-symbol-color.svg" alt=""></div><div class="cap"><b>Colour</b>Light backgrounds</div></div>
+<div class="card"><div class="logo" style="background:#101319"><img src="logos/svg/tiqworld-symbol-white.svg" alt=""></div><div class="cap"><b>White</b>Dark backgrounds</div></div>
+<div class="card"><div class="logo" style="background:#101319"><img src="logos/svg/tiqworld-symbol-color.svg" alt=""></div><div class="cap"><b>Colour on dark</b>Slate 950</div></div>
+<div class="card"><div class="logo" style="background:#F38026"><img src="logos/svg/tiqworld-symbol-white.svg" alt=""></div><div class="cap"><b>White on orange</b></div></div>
+<div class="card"><div class="logo"><img src="logos/svg/tiqworld-symbol-black.svg" alt=""></div><div class="cap"><b>Black</b>One-colour use</div></div>
+<div class="card"><div class="logo"><img src="logos/app-icons/app-icon-dark-1024.png" alt="" style="height:96px;border-radius:22px"></div><div class="cap"><b>App icon</b>Platforms apply their own mask</div></div>
+</div>
+
+<h2>Colour</h2><div class="grid">
+<div class="card"><div class="sw" style="background:#F38026;color:#1D1D1F">#F38026</div><div class="cap"><b>Brand Orange</b>Logo only</div></div>
+<div class="card"><div class="sw" style="background:#E06824;color:#1D1D1F">#E06824</div><div class="cap"><b>Copper 600</b>Primary UI accent</div></div>
+<div class="card"><div class="sw" style="background:#C95616;color:#fff">#C95616</div><div class="cap"><b>Copper 700</b>Hover / pressed</div></div>
+<div class="card"><div class="sw" style="background:#B84A10;color:#fff">#B84A10</div><div class="cap"><b>Orange Text</b>Body-size text on light</div></div>
+<div class="card"><div class="sw" style="background:#0D9488;color:#fff">#0D9488</div><div class="cap"><b>Teal</b>Secondary accent</div></div>
+<div class="card"><div class="sw" style="background:#1D1D1F;color:#fff">#1D1D1F</div><div class="cap"><b>Ink</b>Primary text</div></div>
+<div class="card"><div class="sw" style="background:#F5F5F7;color:#1D1D1F;border-bottom:1px solid #ddd">#F5F5F7</div><div class="cap"><b>Canvas</b>Light page</div></div>
+<div class="card"><div class="sw" style="background:#101319;color:#fff">#101319</div><div class="cap"><b>Slate 950</b>Dark page</div></div>
+<div class="card"><div class="sw" style="background:#181D25;color:#fff">#181D25</div><div class="cap"><b>Slate 900</b>Dark card</div></div>
+</div>
+
+<h2>Buttons and contrast</h2><div class="row"><span class="btn">Primary action</span><span class="btn alt">Secondary</span>
+<span class="btn" style="color:#fff"><span class="bad" style="color:#fff">✕</span> White on orange (2.65:1, don't)</span></div>
+<p style="margin-top:12px">Use dark ink on orange. White text on orange fails WCAG AA.</p>
+
+<h2>Typography</h2><div class="card" style="padding:24px">
+<div style="font-size:48px;line-height:52px;font-weight:700">Talent, verified.</div>
+<div style="font-size:28px;line-height:34px;font-weight:600;margin-top:12px">Space Grotesk, headings and body</div>
+<p style="margin-top:12px">Body 16/24. The quick brown fox jumps over the lazy dog. 0123456789</p>
+<div class="mono">JetBrains Mono · TIQ-2026-0042 · 1,250.00</div></div>
+</main></body></html>

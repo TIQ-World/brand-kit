@@ -1,0 +1,45 @@
+/* TIQWorld brand tokens. Light theme is the default; add .dark on <html> for dark. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap");
+
+:root {
+  /* Brand */
+  --tiq-orange: #F38026;       /* logo colour */
+  --tiq-orange-deep: #D77426;  /* logo shade only */
+
+  /* Accent */
+  --tiq-copper-500: #F59047;
+  --tiq-copper-600: #E06824;   /* primary UI accent */
+  --tiq-copper-700: #C95616;   /* hover / pressed */
+  --tiq-orange-text: #B84A10;  /* orange text on light surfaces, >= 4.5:1 */
+  --tiq-teal: #0D9488;
+
+  /* Light theme surfaces and text */
+  --tiq-canvas: #F5F5F7;
+  --tiq-surface: #FFFFFF;
+  --tiq-surface-nested: #F8F8FA;
+  --tiq-surface-subtle: #F1F1F4;
+  --tiq-text: #1D1D1F;
+  --tiq-text-secondary: #6E6E73;
+  --tiq-text-muted: #86868B;
+  --tiq-border: rgb(0 0 0 / 0.06);
+  --tiq-on-primary: #1D1D1F;   /* text on orange: dark, not white (white = 2.65:1) */
+
+  /* Status */
+  --tiq-red: #DD1313;  --tiq-amber: #986206; --tiq-green: #157E3C;
+  --tiq-blue: #0B64F4; --tiq-violet: #6325F4; --tiq-rose: #D90D2F;
+
+  --tiq-font-sans: "Space Grotesk", system-ui, sans-serif;
+  --tiq-font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+.dark {
+  --tiq-canvas: #101319;
+  --tiq-surface: #181D25;
+  --tiq-surface-nested: #212730;
+  --tiq-surface-subtle: #2B313B;
+  --tiq-text: #E9EAEC;
+  --tiq-text-secondary: #949CA8;
+  --tiq-text-muted: #5E6878;
+  --tiq-border: rgb(255 255 255 / 0.08);
+  --tiq-teal: #13AEAE;
+}
