@@ -1,6 +1,6 @@
 # TIQWorld Brand Kit
 
-Logos, colours, typography and rules for everything TIQWorld publishes. Open [`brand-sheet.html`](brand-sheet.html) for the visual summary, then read the [guidelines](guidelines/brand-guidelines.md).
+Logos, colours, typography and rules for everything TIQWorld publishes. Open [the brand site](https://tiq-world.github.io/brand-kit/) (`index.html`) for the visual summary, then read the [guidelines](guidelines/brand-guidelines.md).
 
 > Status: **v1.1 draft.** Values are extracted from the live product and the existing logo master. Open items for the brand owner are listed at the end of the guidelines.
 
@@ -9,7 +9,7 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [`b
 | Path | What |
 |------|------|
 | `guidelines/brand-guidelines.md` | Name, voice, logo, colour, type, accessibility rules |
-| `brand-sheet.html` | One-page visual reference |
+| `index.html` | One-page visual reference |
 | `logos/wordmark/` | Wordmark and horizontal lockup (outlined SVG): colour, on-dark, white, black |
 | `logos/svg/` | Symbol: colour, white, black (transparent cut-outs) |
 | `logos/png/` | The same at 128, 256, 512 and 1024 px |
