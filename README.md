@@ -8,6 +8,7 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [th
 
 | Path | What |
 |------|------|
+| `guidelines.html` | Designed brand guidelines (also at the site; print to save as PDF) |
 | `guidelines/brand-guidelines.md` | Name, voice, logo, colour, type, accessibility rules |
 | `index.html` | One-page visual reference |
 | `logos/wordmark/` | Wordmark and horizontal lockup (outlined SVG): colour, on-dark, white, black |
@@ -21,6 +22,7 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [th
 | `templates/` | Email signature, social post template |
 | `tokens/` | `tokens.json`, `tokens.css`, `tailwind.preset.cjs` |
 | `scripts/build_assets.py` | Rebuilds symbol variants from `logos/source/` |
+| `scripts/build_guidelines.py` | Regenerates `guidelines.html` |
 | `scripts/build_wordmark.py` | Rebuilds wordmark and lockups (needs fontTools and `fonts/SpaceGrotesk-Bold.ttf`, not committed) |
 
 ## Quick start
