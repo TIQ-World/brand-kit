@@ -108,7 +108,7 @@ footer{{max-width:1040px;margin:96px auto 0;padding:24px 16px 64px;border-top:1p
 <div class="box"><div class="stage white"><div class="clear" style="padding:31px"><div class="in"><img src="{L}" alt="TIQWorld"></div></div></div><div class="cap"><b>x</b> = cap height of "T". For the symbol alone, x = 25% of its width.</div></div>
 <h3>Minimum size</h3><p>Lockup: <b>96 px</b> wide on screen, <b>25 mm</b> in print. Symbol: <b>24 px</b>, <b>8 mm</b>. Below that, use the favicon.</p>
 <h3>Misuse</h3><div class="g g4">
-<div class="box bad"><span class="x">✕</span><div class="stage white"><img src="{L}" height="50" style="transform:scaleX(1.5)" alt=""></div><div class="cap">Don't stretch or squash</div></div>
+<div class="box bad"><span class="x">✕</span><div class="stage white"><img src="{L}" height="38" style="transform:scaleX(1.35)" alt=""></div><div class="cap">Don't stretch or squash</div></div>
 <div class="box bad"><span class="x">✕</span><div class="stage white"><img src="{L}" height="50" style="transform:rotate(-12deg)" alt=""></div><div class="cap">Don't rotate</div></div>
 <div class="box bad"><span class="x">✕</span><div class="stage white"><img src="{L}" height="50" style="filter:hue-rotate(200deg)" alt=""></div><div class="cap">Don't recolour</div></div>
 <div class="box bad"><span class="x">✕</span><div class="stage white"><img src="{L}" height="50" style="filter:drop-shadow(4px 6px 3px rgb(0 0 0/.5))" alt=""></div><div class="cap">Don't add shadows or effects</div></div>
