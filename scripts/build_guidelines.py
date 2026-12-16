@@ -80,7 +80,7 @@ footer{{max-width:1040px;margin:96px auto 0;padding:24px 16px 64px;border-top:1p
 @media(max-width:640px){{.cover h1{{font-size:38px;line-height:42px}}.dd{{grid-template-columns:1fr}}.type1{{font-size:44px;line-height:48px}}}}
 @media print{{nav{{display:none}}.cover{{-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:48px 16px}}*{{-webkit-print-color-adjust:exact;print-color-adjust:exact}}section{{break-inside:avoid-page;padding-top:40px}}}}
 </style></head><body>
-<nav><div><img src="{SY}" alt="TIQWorld"><a href="#brand">Brand</a><a href="#logo">Logo</a><a href="#colour">Colour</a><a href="#type">Typography</a><a href="#voice">Voice</a><a href="#imagery">Imagery</a><a href="#ui">Interface</a><a href="#status">Status</a><a href="index.html">Assets</a></div></nav>
+<nav><div><img src="{SY}" alt="TIQWorld"><a href="#brand">Brand</a><a href="#logo">Logo</a><a href="#colour">Colour</a><a href="#type">Typography</a><a href="#voice">Voice</a><a href="#imagery">Imagery</a><a href="#ui">Interface</a><a href="#status">Status</a><a href="voice.html">Voice</a><a href="social.html">Social kit</a><a href="index.html">Assets</a></div></nav>
 <header class="cover"><div><img src="{LD}" alt="TIQWorld"><h1>Brand Guidelines</h1>
 <p>How to use the TIQWorld name, logo, colour, type, voice and imagery so everything we publish looks and sounds like one company.</p><div class="bar"></div>
 <p style="margin-top:24px;font-size:14px">Version 1.1 · December 2026 · Draft for brand-owner approval</p></div></header>

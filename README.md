@@ -17,12 +17,16 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [th
 | `logos/app-icons/` | App icons (light, dark, orange) and favicon |
 | `logos/product/` | CareerLink lockup. A product mark, not the TIQWorld logo |
 | `logos/source/` | Untouched master files the variants are built from |
+| `voice.html` | Brand voice: traits, tone by situation, vocabulary, rewrites, the claims rule |
+| `social.html` | Social media kit: profiles, pillars, caption examples, templates, workflow |
+| `social/profile/`, `social/templates/` | Avatars, banners, editable post templates (SVG) |
 | `messaging/` | Tagline, boilerplate, bios, "never say" list (verified claims only) |
 | `imagery/`, `video/` | Rules, licence log, approved-cut list |
-| `templates/` | Email signature, social post template |
+| `templates/` | Email signature |
 | `tokens/` | `tokens.json`, `tokens.css`, `tailwind.preset.cjs` |
 | `scripts/build_assets.py` | Rebuilds symbol variants from `logos/source/` |
 | `scripts/build_guidelines.py` | Regenerates `guidelines.html` |
+| `scripts/build_social.py` | Rebuilds social images, raster lockups and post templates |
 | `scripts/build_wordmark.py` | Rebuilds wordmark and lockups (needs fontTools and `fonts/SpaceGrotesk-Bold.ttf`, not committed) |
 
 ## Quick start
