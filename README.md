@@ -18,6 +18,7 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [th
 | `logos/product/` | CareerLink lockup. A product mark, not the TIQWorld logo |
 | `logos/source/` | Untouched master files the variants are built from |
 | `assets.html` | Searchable asset library: preview, download or copy a link for every file (built by `scripts/build_library.py`) |
+| `press.html` | Press kit: boilerplate, fact sheet, logos, colour, naming rules, contacts |
 | `voice.html` | Brand voice: traits, tone by situation, vocabulary, rewrites, the claims rule |
 | `social.html` | Social media kit: profiles, pillars, caption examples, templates, workflow |
 | `social/profile/`, `social/templates/` | Avatars, banners, editable post templates (SVG) |

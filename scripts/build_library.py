@@ -149,7 +149,7 @@ PAGE = """<!doctype html>
 .rules{max-width:1040px;margin:44px auto 0;padding:0 16px}.rules div{background:var(--tiq-canvas);border-radius:12px;padding:16px 20px;font-size:14px;line-height:22px}
 @media(max-width:640px){.tools{top:49px}.count{margin-left:0;width:100%}}
 </style></head><body>
-<nav><div><img src="logos/svg/tiqworld-symbol-color.svg" alt="TIQWorld"><a href="index.html">Overview</a><a href="assets.html">Asset library</a><a href="guidelines.html">Guidelines</a><a href="voice.html">Voice</a><a href="social.html">Social kit</a></div></nav>
+<nav><div><img src="logos/svg/tiqworld-symbol-color.svg" alt="TIQWorld"><a href="index.html">Overview</a><a href="assets.html">Asset library</a><a href="press.html">Press kit</a><a href="guidelines.html">Guidelines</a><a href="voice.html">Voice</a><a href="social.html">Social kit</a></div></nav>
 <header class="cover"><div><img src="logos/wordmark/png/tiqworld-lockup-horizontal-on-dark-800.png" alt="TIQWorld"><h1>Asset Library</h1>
 <p>Every brand file in one place. Preview it, download it, or copy a link to paste into a doc, slide or email.</p>
 <div class="bulk"><a class="p" href="https://github.com/TIQ-World/brand-kit/archive/refs/heads/main.zip">Download everything (.zip)</a><a class="s" href="https://github.com/TIQ-World/brand-kit">View on GitHub</a></div>
