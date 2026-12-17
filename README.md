@@ -17,6 +17,7 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [th
 | `logos/app-icons/` | App icons (light, dark, orange) and favicon |
 | `logos/product/` | CareerLink lockup. A product mark, not the TIQWorld logo |
 | `logos/source/` | Untouched master files the variants are built from |
+| `assets.html` | Searchable asset library: preview, download or copy a link for every file (built by `scripts/build_library.py`) |
 | `voice.html` | Brand voice: traits, tone by situation, vocabulary, rewrites, the claims rule |
 | `social.html` | Social media kit: profiles, pillars, caption examples, templates, workflow |
 | `social/profile/`, `social/templates/` | Avatars, banners, editable post templates (SVG) |
@@ -26,6 +27,7 @@ Logos, colours, typography and rules for everything TIQWorld publishes. Open [th
 | `tokens/` | `tokens.json`, `tokens.css`, `tailwind.preset.cjs` |
 | `scripts/build_assets.py` | Rebuilds symbol variants from `logos/source/` |
 | `scripts/build_guidelines.py` | Regenerates `guidelines.html` |
+| `scripts/build_library.py` | Regenerates `assets.html` from the files on disk (run after adding assets) |
 | `scripts/build_social.py` | Rebuilds social images, raster lockups and post templates |
 | `scripts/build_wordmark.py` | Rebuilds wordmark and lockups (needs fontTools and `fonts/SpaceGrotesk-Bold.ttf`, not committed) |
 
